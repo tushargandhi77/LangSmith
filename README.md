@@ -1,5 +1,10 @@
 # LangSmith Examples & Utilities
 
+![LangSmith](https://img.shields.io/badge/Lang%20Smith-Project-blue)
+![LangGraph](https://img.shields.io/badge/Lang-Graph-green)
+![LangChain](https://img.shields.io/badge/Lang-Chain-orange)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
 This repository contains example scripts and small utilities that demonstrate building LLM-powered apps and instrumenting them with tracing, evaluation, and retrieval techniques. The examples use the LangChain ecosystem, Google generative models (via `langchain_google_genai`), LangGraph, and LangSmith tracing where applicable.
 
 **Quick summary:**
