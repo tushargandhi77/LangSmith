@@ -149,4 +149,3 @@ If you want, I can:
 
 ---
 
-_Generated on your behalf — let me know which next step you'd like me to take._
